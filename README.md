@@ -35,7 +35,6 @@ Yes, absolutely! I actually encourage this and will give you credits in the game
 If you provide maps, your map will be reviewed and I will personally give you 2500 gems and coins. You MAY put your name ONLY once on a sign in the game. Your map may not be stolen from any other project or game, and your assets used MUST be original. 
 
 Maps: 2500/2500 gems and coins each
-
 Weapons: 1000 Gems/Coins (you choose)
 
 # 🌟Want to Rate The Game?🌟
