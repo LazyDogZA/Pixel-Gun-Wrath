@@ -1,4 +1,4 @@
-# Pixel-Gun-Wrath
+# 🔫Pixel-Gun-Wrath🔫 
 
 A fanmade **UNOFFICIAL** older version of Pixel Gun 3D made for the pixel gun 3D clan named, 
 WRATH. 
@@ -7,7 +7,7 @@ This project is fully made by LazyDogZA, only using assets made by the Cubic Gam
 
 Everything is basically ALMOST 1:1 to the older game, but obviously not everything. This project took me alot of time, so feel free to donate to my PayPal! (soon) 
 
-# Questions:
+# ❓Questions⁉️:
 __1. WHEN WILL THE GAME RELEASE?__
 I was aiming for the 1st of January 2027, but that never happend. I am aiming for the 24th of January now. This project was in the making for 5 months, and alot came in the way of that. 
 
