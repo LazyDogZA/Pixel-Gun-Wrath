@@ -37,6 +37,9 @@ If you provide maps, your map will be reviewed and I will personally give you 25
 Maps: 2500/2500 gems and coins each | 
 Weapons: 1000 Gems/Coins (you choose)
 
+# 💳Credits📝:
+All assets belong to Cubic Games. Assets used are not all made or endorsed by LazyDogZA or the creators of Pixel Gun Wrath, and this project was built to be a friendly fan-made older remake of Pixel Gun 3D. I aim to gain no profit or money off Pixel Gun Wrath, except some money for server funding and development, but no players will be forced to buy anything or pay for anything, it will be entirely optional.
+
 # 🌟Want to Rate The Game?🌟
 Please rate the game here by starring this repository! This will boost my player count and I'd really appreciate it! 
 
